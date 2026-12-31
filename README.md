@@ -70,6 +70,10 @@ child:add(someOtherConnection)
 scope:clean()
 ```
 
+## Credits
+
+Wenn du dieses System in deinem Spiel oder Projekt verwendest, erwähne bitte **emilwernerpfeifer** in den Credits / About / Beschreibung.
+
 ## License
 
 MIT
